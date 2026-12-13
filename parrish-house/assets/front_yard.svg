@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#bfe0f2"/><rect y="360" width="800" height="140" fill="#5d8a4a"/>
+<polygon points="360,500 440,500 420,380 380,380" fill="#cbbfa5"/>
+<rect x="200" y="150" width="400" height="230" fill="#f7f4ec" stroke="#888"/>
+<polygon points="180,150 400,55 620,150" fill="#4a4a52"/>
+<rect x="360" y="250" width="80" height="130" fill="#5a3a1a"/><circle cx="425" cy="320" r="7" fill="#c9a227"/>
+<rect x="320" y="215" width="160" height="18" fill="#ddd"/>
+<rect x="330" y="233" width="14" height="147" fill="#eee" stroke="#aaa"/><rect x="375" y="233" width="14" height="147" fill="#eee" stroke="#aaa"/><rect x="415" y="233" width="14" height="147" fill="#eee" stroke="#aaa"/><rect x="460" y="233" width="14" height="147" fill="#eee" stroke="#aaa"/>
+<rect x="235" y="175" width="60" height="90" fill="#cfe4f2" stroke="#5a4632" stroke-width="8"/><line x1="265.0" y1="175" x2="265.0" y2="265" stroke="#5a4632" stroke-width="5"/><rect x="207" y="175" width="22" height="90" fill="#222"/><rect x="301" y="175" width="22" height="90" fill="#222"/><rect x="290" y="175" width="60" height="90" fill="#cfe4f2" stroke="#5a4632" stroke-width="8"/><line x1="320.0" y1="175" x2="320.0" y2="265" stroke="#5a4632" stroke-width="5"/><rect x="262" y="175" width="22" height="90" fill="#222"/><rect x="356" y="175" width="22" height="90" fill="#222"/><rect x="455" y="175" width="60" height="90" fill="#cfe4f2" stroke="#5a4632" stroke-width="8"/><line x1="485.0" y1="175" x2="485.0" y2="265" stroke="#5a4632" stroke-width="5"/><rect x="427" y="175" width="22" height="90" fill="#222"/><rect x="521" y="175" width="22" height="90" fill="#222"/><rect x="510" y="175" width="60" height="90" fill="#cfe4f2" stroke="#5a4632" stroke-width="8"/><line x1="540.0" y1="175" x2="540.0" y2="265" stroke="#5a4632" stroke-width="5"/><rect x="482" y="175" width="22" height="90" fill="#222"/><rect x="576" y="175" width="22" height="90" fill="#222"/>
+<circle cx="110" cy="300" r="70" fill="#3f7031"/><rect x="102" y="350" width="16" height="60" fill="#5a3a1a"/>
+<circle cx="690" cy="300" r="70" fill="#3f7031"/><rect x="682" y="350" width="16" height="60" fill="#5a3a1a"/>
+<text x="400" y="205" font-family="Georgia" font-size="24" text-anchor="middle" fill="#333">1356</text>
+<rect y="452" width="800" height="48" fill="#1f2a3a"/><text x="400" y="484" font-family="Georgia,serif" font-size="26" fill="#f5efe0" text-anchor="middle">Front Yard &amp; Exterior</text></svg>

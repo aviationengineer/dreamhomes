@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#dcebee"/><rect y="360" width="800" height="140" fill="#c8d8da"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="600" y="70" width="100" height="140" fill="#cfe4f2" stroke="#5a4632" stroke-width="8"/><line x1="650.0" y1="70" x2="650.0" y2="210" stroke="#5a4632" stroke-width="5"/><rect x="572" y="70" width="22" height="140" fill="#222"/><rect x="706" y="70" width="22" height="140" fill="#222"/><rect x="120" y="290" width="330" height="80" rx="40" fill="#fff" stroke="#9ab"/><rect x="140" y="270" width="40" height="40" fill="#c0c8cc"/><rect x="540" y="250" width="130" height="110" fill="#fff" stroke="#9ab"/><ellipse cx="605" cy="285" rx="48" ry="20" fill="#dcebee"/><rect x="560" y="120" width="90" height="110" rx="40" fill="#cfe4f2" stroke="#8aa"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="26" fill="#f5efe0" text-anchor="middle">Bathrooms (4)</text></svg>
