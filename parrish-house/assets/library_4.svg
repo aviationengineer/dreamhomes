@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#e2d4b8"/><rect y="360" width="800" height="140" fill="#7a5230"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="150" y="60" width="500" height="300" rx="18" fill="#ffffff" opacity="0.55" stroke="#2e4a7a" stroke-width="6"/><rect x="270.0" y="150" width="20.0" height="87.5" fill="#7a2e2e"/><rect x="297.5" y="150" width="20.0" height="87.5" fill="#2e4a7a"/><rect x="325.0" y="150" width="20.0" height="87.5" fill="#3f7031"/><rect x="352.5" y="150" width="20.0" height="87.5" fill="#c9a227"/><rect x="380.0" y="150" width="20.0" height="87.5" fill="#5b3a6e"/><line x1="400" y1="0" x2="400" y2="70" stroke="#444" stroke-width="4"/><circle cx="400" cy="92" r="26" fill="#f2c94c"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Library — Reading desk</text></svg>

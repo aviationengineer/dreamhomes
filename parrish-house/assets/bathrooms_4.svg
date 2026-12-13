@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#dce8ea"/><rect y="360" width="800" height="140" fill="#b8c8ca"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="150" y="60" width="500" height="300" rx="18" fill="#ffffff" opacity="0.55" stroke="#2e6a7a" stroke-width="6"/><ellipse cx="407.5" cy="237.5" rx="137.5" ry="52.5" fill="#ffffff" stroke="#8aa"/><rect x="282.5" y="275.0" width="17.5" height="32.5" fill="#666"/><rect x="515.0" y="275.0" width="17.5" height="32.5" fill="#666"/><line x1="400" y1="0" x2="400" y2="70" stroke="#444" stroke-width="4"/><circle cx="400" cy="92" r="26" fill="#f2c94c"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Bathrooms — Shower &amp; tile</text></svg>

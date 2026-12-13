@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#ead9c2"/><rect y="360" width="800" height="140" fill="#7a5230"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="560" y="80" width="150" height="200" fill="#dfeaf2" stroke="#5a3a1a" stroke-width="8"/><line x1="635" y1="80" x2="635" y2="280" stroke="#5a3a1a" stroke-width="5"/><rect x="120" y="257.5" width="228.0" height="20.9" fill="#5a3a1a"/><rect x="139.0" y="278.4" width="15.2" height="57.0" fill="#5a3a1a"/><rect x="313.79999999999995" y="278.4" width="15.2" height="57.0" fill="#5a3a1a"/><circle cx="158.0" cy="249.9" r="13.299999999999999" fill="#fff" stroke="#bbb"/><circle cx="210.25" cy="249.9" r="13.299999999999999" fill="#fff" stroke="#bbb"/><circle cx="262.5" cy="249.9" r="13.299999999999999" fill="#fff" stroke="#bbb"/><circle cx="314.75" cy="249.9" r="13.299999999999999" fill="#fff" stroke="#bbb"/><line x1="400" y1="0" x2="400" y2="70" stroke="#444" stroke-width="4"/><circle cx="400" cy="92" r="26" fill="#f2c94c"/><ellipse cx="400" cy="425" rx="240" ry="42" fill="#c9a227" opacity="0.8"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Dining Room — Formal table setting</text></svg>

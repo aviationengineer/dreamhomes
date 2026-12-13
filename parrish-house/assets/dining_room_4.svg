@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#ead9c2"/><rect y="360" width="800" height="140" fill="#7a5230"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="150" y="60" width="500" height="300" rx="18" fill="#ffffff" opacity="0.55" stroke="#c9a227" stroke-width="6"/><rect x="270" y="212.5" width="300.0" height="27.5" fill="#5a3a1a"/><rect x="295.0" y="240.0" width="20.0" height="75.0" fill="#5a3a1a"/><rect x="525.0" y="240.0" width="20.0" height="75.0" fill="#5a3a1a"/><circle cx="320.0" cy="202.5" r="17.5" fill="#fff" stroke="#bbb"/><circle cx="388.75" cy="202.5" r="17.5" fill="#fff" stroke="#bbb"/><circle cx="457.5" cy="202.5" r="17.5" fill="#fff" stroke="#bbb"/><circle cx="526.25" cy="202.5" r="17.5" fill="#fff" stroke="#bbb"/><line x1="400" y1="0" x2="400" y2="70" stroke="#444" stroke-width="4"/><circle cx="400" cy="92" r="26" fill="#f2c94c"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Dining Room — Shuttered windows</text></svg>

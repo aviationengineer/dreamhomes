@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<polygon points="0,500 0,220 400,40 800,220 800,500" fill="#d8c8a8"/><rect y="380" width="800" height="120" fill="#8a6a44"/>
+<polygon points="0,220 400,40 800,220" fill="none" stroke="#5a4632" stroke-width="14"/>
+<circle cx="400" cy="170" r="46" fill="#cfe4f2" stroke="#5a4632" stroke-width="8"/>
+<rect x="300" y="300" width="200" height="24" fill="#5a3a1a"/><rect x="320" y="324" width="16" height="70" fill="#5a3a1a"/><rect x="464" y="324" width="16" height="70" fill="#5a3a1a"/>
+<rect x="345" y="262" width="110" height="38" rx="6" fill="#7a5230"/><text x="400" y="287" font-family="Georgia" font-size="17" text-anchor="middle" fill="#f5efe0">THE GAME</text>
+<rect x="90" y="320" width="130" height="70" fill="#6e4a2a"/><rect x="580" y="320" width="130" height="70" fill="#6e4a2a"/>
+<rect x="120" y="230" width="80" height="90" fill="#c9b892" stroke="#5a4632" stroke-width="6"/><rect x="600" y="230" width="80" height="90" fill="#c9b892" stroke="#5a4632" stroke-width="6"/>
+<rect y="452" width="800" height="48" fill="#1f2a3a"/><text x="400" y="484" font-family="Georgia,serif" font-size="26" fill="#f5efe0" text-anchor="middle">The Tremendous Attic</text></svg>

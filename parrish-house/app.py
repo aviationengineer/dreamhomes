@@ -50,8 +50,32 @@ ROOMS = [
 PLANS = {"Exterior": "plan_ground.svg", "Ground Floor": "plan_ground.svg",
          "Upper Floor": "plan_upper.svg", "Attic": "plan_attic.svg"}
 
+# Four views per room: main view + three details (assets/<key>_1.svg .. _4.svg)
+VIEWS = {
+    "front_yard": ["Main view", "Stone entry & columns", "Lion-head knockers", "Lawn, trees & path"],
+    "foyer": ["Main view", "Grand staircase", "Grandfather clock", "Marble floor"],
+    "living_room": ["Main view", "Oversized fireplace", "Vaulted ceiling", "Garden windows"],
+    "library": ["Main view", "Bust niche", "Oak shelves", "Reading desk"],
+    "dining_room": ["Main view", "Chandelier", "Formal table setting", "Shuttered windows"],
+    "kitchen": ["Main view", "Pantry shelves", "Island & stools", "Garden door"],
+    "parlor": ["Main view", "Reception desk", "Parlor bar", "Guest lounge chairs"],
+    "landing": ["Main view", "Balcony doors", "Attic stair", "Landing portraits"],
+    "primary_bedroom": ["Main view", "Four-poster bed", "Ensuite door", "Fireplace corner"],
+    "bedroom_2": ["Main view", "Window seat", "Wardrobe wall", "Reading chair"],
+    "bedroom_3": ["Main view", "Children's wing beds", "Toy chest", "Dormer window"],
+    "bathrooms": ["Main view", "Clawfoot tub", "Marble vanity", "Shower & tile"],
+    "servants_rooms": ["Main view", "Guest bed", "Writing desk", "Ensuite option"],
+    "attic": ["Main view", "Game table", "Trunks & portraits", "Dormer light"],
+}
+
+def go_to_room(i):
+    st.session_state.idx = i
+    st.session_state.img = 0
+
 if "idx" not in st.session_state:
     st.session_state.idx = 0
+if "img" not in st.session_state:
+    st.session_state.img = 0
 
 st.title("🏠 Parrish House Tour")
 st.caption("Jumanji (1995) replica concept — original design interpretation. The film house was a Vancouver "
@@ -65,20 +89,50 @@ with st.sidebar:
     labels = [f"{ROOMS[i][2]}" for i in visible]
     current = visible.index(st.session_state.idx) if st.session_state.idx in visible else 0
     pick = st.selectbox("Room", labels, index=current)
-    st.session_state.idx = visible[labels.index(pick)]
+    if visible[labels.index(pick)] != st.session_state.idx:
+        go_to_room(visible[labels.index(pick)])
     c1, c2 = st.columns(2)
     if c1.button("⬅ Previous", use_container_width=True):
-        st.session_state.idx = (st.session_state.idx - 1) % len(ROOMS); st.rerun()
+        go_to_room((st.session_state.idx - 1) % len(ROOMS)); st.rerun()
     if c2.button("Next ➡", use_container_width=True):
-        st.session_state.idx = (st.session_state.idx + 1) % len(ROOMS); st.rerun()
+        go_to_room((st.session_state.idx + 1) % len(ROOMS)); st.rerun()
+    st.markdown("**Go to a room**")
+    for i, r in enumerate(ROOMS):
+        if st.button(f"{'📍 ' if i == st.session_state.idx else ''}{r[2]}", key=f"room_{i}",
+                     use_container_width=True):
+            go_to_room(i); st.rerun()
     st.progress((st.session_state.idx + 1) / len(ROOMS),
                 text=f"Room {st.session_state.idx + 1} of {len(ROOMS)}")
 
 floor_name, key, title, desc, highlights = ROOMS[st.session_state.idx]
 st.subheader(f"{title}  ·  {floor_name}")
+# Direct room grid — jump to any room in one click
+st.markdown("**Go to a room:**")
+grid = st.columns(4)
+for i, r in enumerate(ROOMS):
+    if grid[i % 4].button(f"{'📍 ' if i == st.session_state.idx else ''}{r[2]}",
+                           key=f"grid_{i}", use_container_width=True):
+        go_to_room(i); st.rerun()
+
 left, right = st.columns([3, 2])
 with left:
-    st.image(str(ASSETS / f"{key}.svg"), use_container_width=True)
+    views = VIEWS[key]
+    st.image(str(ASSETS / f"{key}_{st.session_state.img + 1}.svg"), use_container_width=True,
+             caption=f"{title} — {views[st.session_state.img]}")
+    ic1, ic2, ic3 = st.columns([1, 2, 1])
+    if ic1.button("⬅ Image", use_container_width=True):
+        st.session_state.img = (st.session_state.img - 1) % 4; st.rerun()
+    ic2.markdown(f"<div style='text-align:center;padding-top:8px'>Image {st.session_state.img + 1} of 4 — {views[st.session_state.img]}</div>",
+                 unsafe_allow_html=True)
+    if ic3.button("Image ➡", use_container_width=True):
+        st.session_state.img = (st.session_state.img + 1) % 4; st.rerun()
+    thumbs = st.columns(4)
+    for n in range(4):
+        with thumbs[n]:
+            st.image(str(ASSETS / f"{key}_{n + 1}.svg"), use_container_width=True)
+            if st.button(f"{'● ' if n == st.session_state.img else ''}{views[n]}",
+                         key=f"thumb_{key}_{n}", use_container_width=True):
+                st.session_state.img = n; st.rerun()
 with right:
     st.write(desc)
     st.info(highlights)

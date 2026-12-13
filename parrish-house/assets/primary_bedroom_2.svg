@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#e8d8dc"/><rect y="360" width="800" height="140" fill="#7a5230"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="90" y="80" width="150" height="200" fill="#dfeaf2" stroke="#5a3a1a" stroke-width="8"/><line x1="165" y1="80" x2="165" y2="280" stroke="#5a3a1a" stroke-width="5"/><rect x="300" y="236.0" width="252.99999999999997" height="69.0" fill="#f5efe0"/><rect x="300" y="190" width="29.9" height="126.49999999999999" fill="#5a3a1a"/><rect x="523.1" y="190" width="29.9" height="126.49999999999999" fill="#5a3a1a"/><rect x="329.9" y="253.25" width="193.2" height="51.74999999999999" fill="#7a2e4e"/><ellipse cx="400" cy="425" rx="240" ry="42" fill="#7a2e4e" opacity="0.8"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Primary Bedroom — Four-poster bed</text></svg>

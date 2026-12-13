@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#e8d8dc"/><rect y="360" width="800" height="140" fill="#7a5230"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="560" y="80" width="150" height="200" fill="#dfeaf2" stroke="#5a3a1a" stroke-width="8"/><line x1="635" y1="80" x2="635" y2="280" stroke="#5a3a1a" stroke-width="5"/><rect x="120" y="248.0" width="209.0" height="57.0" fill="#f5efe0"/><rect x="120" y="210" width="24.7" height="104.5" fill="#5a3a1a"/><rect x="304.29999999999995" y="210" width="24.7" height="104.5" fill="#5a3a1a"/><rect x="144.7" y="262.25" width="159.6" height="42.75" fill="#7a2e4e"/><line x1="400" y1="0" x2="400" y2="70" stroke="#444" stroke-width="4"/><circle cx="400" cy="92" r="26" fill="#f2c94c"/><ellipse cx="400" cy="425" rx="240" ry="42" fill="#7a2e4e" opacity="0.8"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Primary Bedroom — Ensuite door</text></svg>

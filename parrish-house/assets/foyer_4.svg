@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#efe6d0"/><rect y="360" width="800" height="140" fill="#cbbfa5"/>
+<rect y="350" width="800" height="12" fill="#00000022"/>
+<rect x="150" y="60" width="500" height="300" rx="18" fill="#ffffff" opacity="0.55" stroke="#5a3a1a" stroke-width="6"/><rect x="270.0" y="300.0" width="187.5" height="22.5" fill="#5a3a1a"/><rect x="312.5" y="267.5" width="187.5" height="22.5" fill="#5a3a1a"/><rect x="355.0" y="235.0" width="187.5" height="22.5" fill="#5a3a1a"/><rect x="397.5" y="202.5" width="187.5" height="22.5" fill="#5a3a1a"/><rect x="440.0" y="170.0" width="187.5" height="22.5" fill="#5a3a1a"/><line x1="400" y1="0" x2="400" y2="70" stroke="#444" stroke-width="4"/><circle cx="400" cy="92" r="26" fill="#f2c94c"/>
+<rect x="0" y="452" width="800" height="48" fill="#1f2a3a"/>
+<text x="400" y="484" font-family="Georgia,serif" font-size="24" fill="#f5efe0" text-anchor="middle">Grand Foyer — Marble floor</text></svg>

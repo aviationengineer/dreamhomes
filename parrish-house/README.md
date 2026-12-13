@@ -19,3 +19,7 @@ streamlit run app.py
 - Repository: `aviationengineer/dreamhomes`
 - Branch: `main`
 - Main file path: `parrish-house/app.py`
+
+## Update 2026-12-13
+- Go to each room directly (room grid + sidebar room list).
+- Four illustration images per room (56 total): main view + 3 details, thumbnail browser with Image 1 of 4 counter.
