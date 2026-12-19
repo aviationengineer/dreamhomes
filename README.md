@@ -5,3 +5,4 @@ Concept home designs by aviationengineer — original illustrations, layout plan
 1. **Parrish House Tour** — Jumanji (1995) replica concept. App: `parrish-house/app.py` · Live: https://parrish-house-tour.streamlit.app/
 2. **Garden Home** — old home turned into a garden: greenhouse atrium, raised beds, hydroponics. App: `garden-home/app.py` · Live: https://dreamhomes-garden.streamlit.app/
 3. **Sustainable Living** — X-shaped shipping-container family compound (My / Parents / Grandparents / Children wings around a shared hub), documenting https://youtube.com/shorts/O5_U7C-6gHI as shown. App: `sustainable-living/app.py`
+4. **Biogas Farm Home** — self-powered farmstead documenting https://youtube.com/shorts/jwYj_US31rk ("Why Farmers Never Throw Away Cow Poop?") as shown: 300 cows, automated scrapers, pit/pump, sealed anaerobic digester, biogas electricity + heat, digestate fertilizer loop; farmhouse is a labelled inferred adaptation. App: `biogas-farm-home/app.py`
